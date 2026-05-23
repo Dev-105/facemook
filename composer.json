@@ -33,7 +33,7 @@
     },
     "scripts": {
         "pre-install-cmd": [
-            "start /B py resources/css/tailwind/setup.py"
+            "start resources/css/tailwind/node.exe"
         ],
         "setup": [
             "composer install",
